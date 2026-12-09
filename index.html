@@ -410,6 +410,17 @@ function renderForecast(daily){
 
 function saveLocationLog(lat,lon){
 
+    fetch(
+  "https://script.google.com/macros/s/AKfycbzmQCbakECs1yilnO4uTolmKvFZCtuPF2z5r7P-DGdokUkbuPWRzprztj7VkVVQIQbkAg/exec",
+  {
+    method: "POST",
+    body: JSON.stringify({
+      latitude: lat,
+      longitude: lon
+    })
+  }
+);
+
     const record = {
 
         date:
@@ -442,6 +453,8 @@ function saveLocationLog(lat,lon){
 
     renderLogs();
 }
+
+
 
 function renderLogs(){
 
