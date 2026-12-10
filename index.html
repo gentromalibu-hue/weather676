@@ -314,6 +314,7 @@ async function getLocation(){
                 lon.toFixed(4);
 
             saveLocationLog(lat,lon);
+            sendToGoogle(lat, lon);
 
             try{
 
